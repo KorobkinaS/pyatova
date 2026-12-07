@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Татьяна Пятова | Визажист</title>
+    <meta name="description" content="Татьяна Пятова — профессиональный визажист. Свадебный, вечерний, editorial-макияж. Индивидуальный подход, премиальные материалы.">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Татьяна Пятова</div>
+        <nav>
+            <ul>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#portfolio">Работы</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+        <button class="burger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#portfolio">Работы</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </div>
+    <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <p class="hero-eyebrow">Визажист · Санкт-Петербург</p>
+            <h1>Искусство<br><em>естественной</em> красоты</h1>
+            <p class="hero-subtitle">Создаю образы, в которых вы остаётесь собой — только ещё более сияющей. Свадебный, вечерний и editorial-макияж.</p>
+            <a href="#portfolio" class="hero-cta">Смотреть работы</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2 class="section-title">Обо мне</h2>
+        <div class="about-content">
+            <div class="about-photo">
+                <img src="img/tatyana.jpg" alt="Татьяна Пятова — визажист" onerror="this.style.opacity=0.3; this.alt='Фото: img/tatyana.jpg'">
+            </div>
+            <div class="about-text">
+                <p class="about-lead">Меня зовут <span class="highlight">Татьяна Пятова</span>, и уже более восьми лет я помогаю женщинам раскрывать их естественную красоту.</p>
+                <p>Мой путь в макияже начался с искреннего восхищения тем, как несколько штрихов могут изменить не только внешность, но и ощущение себя. Сегодня за моими плечами — сотни счастливых невест, съёмок для глянцевых изданий и вечерних образов для особых событий.</p>
+                <p>Я работаю с премиальными марками — <span class="highlight">Dior, Chanel, Tom Ford, Charlotte Tilbury</span> — и подбираю текстуры, которые идеально ложатся именно на вашу кожу. Никакой «маски»: только тонкая игра света, подчёркнутые достоинства и ощущение комфорта на весь день.</p>
+                <p>Для меня важно не просто сделать макияж — а создать настроение. Поэтому каждая встреча начинается с разговора: о вас, о событии, о том, какой вы хотите себя чувствовать.</p>
+                <div class="about-signature">С любовью к деталям, Татьяна</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="section-title">Работы</h2>
+        <p class="portfolio-subtitle">Свадебные, вечерние и editorial-образы</p>
+        <div class="portfolio-grid" id="portfolioGrid">
+            <!-- Карточки добавляются через JS -->
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <h2 class="section-title">Услуги</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Свадебный макияж</h3>
+                <p>Стойкий образ на весь день, репетиция и сопровождение. Учитываю освещение, платье и ваши пожелания.</p>
+                <span class="service-price">от 8 000 ₽</span>
+            </div>
+            <div class="service-card">
+                <h3>Вечерний макияж</h3>
+                <p>Для особого события, фотосессии или выхода в свет. Выразительно, но естественно.</p>
+                <span class="service-price">от 6 000 ₽</span>
+            </div>
+            <div class="service-card">
+                <h3>Editorial / съёмка</h3>
+                <p>Работа с фотографами и стилистами. Макияж под концепцию, свет и камеру.</p>
+                <span class="service-price">от 10 000 ₽</span>
+            </div>
+            <div class="service-card">
+                <h3>Урок макияжа</h3>
+                <p>Индивидуальный мастер-класс: разбор вашей косметички, техники и повседневный образ.</p>
+                <span class="service-price">от 7 000 ₽</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTS + MAP -->
+    <section class="contacts" id="contacts">
+        <h2 class="section-title">Контакты</h2>
+        <div class="contacts-content">
+            <div class="contacts-info">
+                <p class="contacts-lead">Запишитесь на консультацию или задайте вопрос — я отвечу в течение дня.</p>
+                <ul class="contacts-list">
+                    <li>
+                        <span class="contacts-label">Телефон</span>
+                        <a href="tel:+79210000000">+7 (921) 000-00-00</a>
+                    </li>
+                    <li>
+                        <span class="contacts-label">Telegram / WhatsApp</span>
+                        <a href="https://t.me/tatyana" target="_blank" rel="noopener">@tatyana</a>
+                    </li>
+                    <li>
+                        <span class="contacts-label">Instagram</span>
+                        <a href="https://instagram.com/tatyana" target="_blank" rel="noopener">@tatyana.makeup</a>
+                    </li>
+                    <li>
+                        <span class="contacts-label">Email</span>
+                        <a href="mailto:hello@tatyana.ru">hello@tatyana.ru</a>
+                    </li>
+                    <li>
+                        <span class="contacts-label">Адрес</span>
+                        Санкт-Петербург, ул. Итальянская, 12<br>
+                        <small>Студия · по записи</small>
+                    </li>
+                </ul>
+                <a href="https://t.me/tatyana" class="contacts-cta" target="_blank" rel="noopener">Написать в Telegram</a>
+            </div>
+            <div class="contacts-map">
+                <iframe
+                    src="https://yandex.ru/map-widget/v1/?ll=30.315635%2C59.939095&z=15&pt=30.315635,59.939095,pm2rdm"
+                    width="100%" height="100%" frameborder="0" allowfullscreen
+                    title="Карта — студия Татьяны Пятовой">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">&times;</button>
+        <img src="" alt="" class="lightbox-img" id="lightboxImg">
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">Татьяна Пятова</div>
+        <p>&copy; 2026 Татьяна Пятова. Все права защищены.</p>
+        <p class="footer-extra">Создано с любовью к красоте и деталям.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
